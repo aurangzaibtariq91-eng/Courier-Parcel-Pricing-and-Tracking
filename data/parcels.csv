@@ -1,0 +1,5 @@
+Parcel ID,Sender,Receiver,Weight,Price,Status
+,,,,,Booked
+,,,,,Booked
+P101,ali,bilal,2.0,350.0,Booked
+P102,ali,bilal,2.0,350.0,Delivered
